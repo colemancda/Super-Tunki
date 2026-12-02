@@ -42,6 +42,9 @@ struct Entry: Decodable {
     var inset: [Int]?           // [x, y] source px cut off each side of every rect (tiles: skip ragged cell edges)
     var solid: Bool?            // tiles: fill holes and magenta-tinged edge pixels from neighbours, fully opaque
     var defringe: Int?          // extra passes that peel pink glow (magenta mixed into a soft edge) off the outline
+    var wrapX: Int?             // make the crop seamless left-to-right: cross-fade this many source px of the right end into the left
+    var wrapY: Int?             // same, top-to-bottom
+    var cut: [Int]?             // [cols, rows]: after scaling to `size`, cut into this many equal frames (row-major from the top)
 }
 
 // MARK: - Bitmap helpers
@@ -199,6 +202,30 @@ func figureRects(_ b: Bitmap) -> [Rect] {
     return out
 }
 
+/// Crop r out of b and make it seamless: the last `wx` columns (`wy` rows) fade into the first ones,
+/// then are dropped, so the right edge continues straight into the left edge when repeated.
+func wrapped(_ b: Bitmap, _ r: Rect, wx: Int, wy: Int) -> Bitmap {
+    var crop = Bitmap(w: r.w, h: r.h)
+    for y in 0..<r.h { for x in 0..<r.w { for k in 0..<4 { crop.px[(y * r.w + x) * 4 + k] = b.px[((r.y + y) * b.w + r.x + x) * 4 + k] } } }
+    func blendX(_ src: Bitmap, _ n: Int) -> Bitmap {
+        guard n > 0 else { return src }
+        var out = Bitmap(w: src.w - n, h: src.h)
+        for y in 0..<out.h { for x in 0..<out.w { for k in 0..<4 {
+            let a = Double(src.px[(y * src.w + x) * 4 + k])
+            guard x < n else { out.px[(y * out.w + x) * 4 + k] = UInt8(a); continue }
+            let t = Double(x) / Double(n), b2 = Double(src.px[(y * src.w + out.w + x) * 4 + k])
+            out.px[(y * out.w + x) * 4 + k] = UInt8((b2 * (1 - t) + a * t).rounded())
+        } } }
+        return out
+    }
+    func transpose(_ src: Bitmap) -> Bitmap {
+        var out = Bitmap(w: src.h, h: src.w)
+        for y in 0..<src.h { for x in 0..<src.w { for k in 0..<4 { out.px[(x * out.w + y) * 4 + k] = src.px[(y * src.w + x) * 4 + k] } } }
+        return out
+    }
+    return transpose(blendX(transpose(blendX(crop, wx)), wy))
+}
+
 /// Crop r out of b and resample to (ow, oh) with high quality.
 func resample(_ b: Bitmap, _ r: Rect, _ ow: Int, _ oh: Int, flip: Bool) -> CGImage {
     let src = cgImage(b).cropping(to: CGRect(x: r.x, y: r.y, width: r.w, height: r.h))!
@@ -261,9 +288,22 @@ for e in manifest.sprites {
     var canvasW = 0, canvasH = 0
     if let s = e.size {
         let ow = Int((s[0] * ppu).rounded()), oh = Int((s[1] * ppu).rounded())
-        images = rects.map { resample(bmp, $0, ow, oh, flip: e.flipX == true) }
+        images = rects.map { r in
+            guard e.wrapX != nil || e.wrapY != nil else { return resample(bmp, r, ow, oh, flip: e.flipX == true) }
+            let w = wrapped(bmp, r, wx: e.wrapX ?? 0, wy: e.wrapY ?? 0)
+            return resample(w, Rect(x: 0, y: 0, w: w.w, h: w.h), ow, oh, flip: e.flipX == true)
+        }
         if e.solid == true { images = images.map(solidify) }
         canvasW = ow; canvasH = oh
+        if let cut = e.cut {
+            let cw = ow / cut[0], ch = oh / cut[1]
+            images = images.flatMap { img in
+                (0..<cut[1]).flatMap { row in (0..<cut[0]).map { col in
+                    img.cropping(to: CGRect(x: col * cw, y: row * ch, width: cw, height: ch))!
+                } }
+            }
+            canvasW = cw; canvasH = ch
+        }
     } else {
         let scale: Double
         if let ref = e.scaleOf { scale = scales[ref]! }

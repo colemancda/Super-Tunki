@@ -19,15 +19,30 @@
     "h" : 260,
     "w" : 132
   },
+  "boulder" : {
+    "count" : 1,
+    "h" : 22,
+    "w" : 22
+  },
   "coin" : {
     "count" : 8,
-    "h" : 14,
-    "w" : 14
+    "h" : 16,
+    "w" : 16
   },
   "deco_ferns" : {
     "count" : 3,
     "h" : 16,
     "w" : 30
+  },
+  "fg_bush" : {
+    "count" : 3,
+    "h" : 108,
+    "w" : 122
+  },
+  "fg_lianas" : {
+    "count" : 1,
+    "h" : 130,
+    "w" : 198
   },
   "fg_plant" : {
     "count" : 8,
@@ -36,18 +51,43 @@
   },
   "frog_hop" : {
     "count" : 2,
-    "h" : 26,
-    "w" : 20
+    "h" : 34,
+    "w" : 24
   },
   "frog_idle" : {
     "count" : 4,
-    "h" : 14,
-    "w" : 18
+    "h" : 18,
+    "w" : 24
   },
   "frog_stun" : {
     "count" : 4,
-    "h" : 14,
+    "h" : 18,
+    "w" : 20
+  },
+  "ground_cap" : {
+    "count" : 2,
+    "h" : 80,
+    "w" : 44
+  },
+  "ground_fill" : {
+    "count" : 64,
+    "h" : 16,
     "w" : 16
+  },
+  "ground_top" : {
+    "count" : 72,
+    "h" : 16,
+    "w" : 16
+  },
+  "hang_moss" : {
+    "count" : 1,
+    "h" : 24,
+    "w" : 28
+  },
+  "hang_roots" : {
+    "count" : 1,
+    "h" : 24,
+    "w" : 18
   },
   "heart" : {
     "count" : 1,
@@ -111,23 +151,48 @@
   },
   "jaguar_prowl" : {
     "count" : 8,
-    "h" : 22,
-    "w" : 30
+    "h" : 30,
+    "w" : 40
   },
   "jaguar_stun" : {
     "count" : 4,
-    "h" : 30,
-    "w" : 26
+    "h" : 40,
+    "w" : 36
   },
   "lily" : {
     "count" : 1,
     "h" : 28,
     "w" : 44
   },
+  "log_mossy" : {
+    "count" : 1,
+    "h" : 30,
+    "w" : 80
+  },
   "log_platform" : {
     "count" : 1,
     "h" : 8,
     "w" : 48
+  },
+  "moss_drape" : {
+    "count" : 1,
+    "h" : 40,
+    "w" : 18
+  },
+  "ruin_block" : {
+    "count" : 16,
+    "h" : 16,
+    "w" : 16
+  },
+  "ruin_cap" : {
+    "count" : 2,
+    "h" : 16,
+    "w" : 14
+  },
+  "ruin_top" : {
+    "count" : 4,
+    "h" : 22,
+    "w" : 16
   },
   "sun_disc" : {
     "count" : 1,
@@ -161,43 +226,43 @@
   },
   "toucan_fly" : {
     "count" : 8,
-    "h" : 28,
-    "w" : 32
+    "h" : 34,
+    "w" : 38
   },
   "toucan_hit" : {
     "count" : 3,
-    "h" : 32,
-    "w" : 32
+    "h" : 40,
+    "w" : 40
   },
   "tunki_dash" : {
     "count" : 8,
-    "h" : 34,
-    "w" : 34
+    "h" : 52,
+    "w" : 52
   },
   "tunki_glide" : {
     "count" : 8,
-    "h" : 30,
-    "w" : 32
+    "h" : 44,
+    "w" : 46
   },
   "tunki_hurt" : {
     "count" : 8,
-    "h" : 34,
-    "w" : 34
+    "h" : 50,
+    "w" : 52
   },
   "tunki_idle" : {
     "count" : 8,
-    "h" : 34,
-    "w" : 34
+    "h" : 50,
+    "w" : 50
   },
   "tunki_jump" : {
     "count" : 8,
-    "h" : 36,
-    "w" : 34
+    "h" : 52,
+    "w" : 50
   },
   "tunki_walk" : {
     "count" : 8,
-    "h" : 34,
-    "w" : 34
+    "h" : 50,
+    "w" : 52
   },
   "ui_button" : {
     "count" : 1,

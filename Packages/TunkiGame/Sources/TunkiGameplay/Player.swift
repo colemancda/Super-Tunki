@@ -3,7 +3,7 @@ import TunkiEngine
 
 /// Movement tunables (logical pixels and seconds). Moves to MovementTuning.json once hot reload exists.
 enum Tuning {
-    static let runSpeed: CGFloat = 118
+    static let runSpeed: CGFloat = 126
     static let groundAccel: CGFloat = 1100
     static let groundDecel: CGFloat = 1500
     static let airAccel: CGFloat = 760
@@ -54,7 +54,7 @@ final class Player {
     var isVulnerable: Bool { !dead && invulnerable <= 0 && !isDashing }
 
     init(library: TextureLibrary, position: CGPoint) {
-        body = Body(position: position, size: CGSize(width: 12, height: 22))
+        body = Body(position: position, size: CGSize(width: 16, height: 30))
         animator = SpriteAnimator(sprite: node)
         idle = library.clip("tunki_idle", fps: 7)
         walk = library.clip("tunki_walk", fps: 13)

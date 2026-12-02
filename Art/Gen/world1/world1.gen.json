@@ -224,6 +224,44 @@
       ],
       "status": "pick (minor fix)",
       "notes": "Dart totem, dart, brazier unlit and lit, sun-door gate, sun mirror, cabeza clava wall block, hanging weight. Greener stone than the interior tiles (recolour). The lit brazier glow and gate sides carry magenta fringe."
+    },
+    {
+      "kind": "set pieces jungle ground",
+      "file": "Art/Gen/world1/setpieces/ground_v1.png",
+      "task_id": "01a23819-207f-717c-97b4-bbf6648db57b",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png",
+        "Art/Refs/world1/w1_ruin_block.png"
+      ],
+      "status": "pick",
+      "notes": "Seamless mossy ledge strip (sliced as ground_top, 24x3 tiles), seamless earth fill (ground_fill, 8x8), left/right rounded caps (outer parts), hanging moss, roots, boulder."
+    },
+    {
+      "kind": "set pieces Chavin ruins",
+      "file": "Art/Gen/world1/setpieces/ruins_v1.png",
+      "task_id": "01a23819-2c98-7181-a3fd-e72a26d09e8a",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/world1/w1_ruin_block.png",
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick",
+      "notes": "2x2 carved greca blocks (ruin_block, 4 designs of 2x2 tiles), mossy greca lintel strip (ruin_top), corner caps, moss drape, mossy log bridge (log_mossy). Lintel and log run off the right edge."
+    },
+    {
+      "kind": "parallax z+50 front framing",
+      "file": "Art/Gen/world1/parallax/front_frame_v1.png",
+      "task_id": "01a23819-3796-7659-852a-2a7ac2578b54",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick",
+      "notes": "Dark near-silhouette foliage: 3 bottom bush clusters (fg_bush) and a liana curtain (fg_lianas). The branch's trunk ends in a flat black block, so the branch is not used."
     }
   ],
   "mockup": "Art/Gen/world1/w1_mockup_v1.png (scratch composite of the picks plus Tunki idle)",

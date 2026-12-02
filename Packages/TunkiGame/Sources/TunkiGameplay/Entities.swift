@@ -61,7 +61,7 @@ final class Frog: Enemy {
         idle = library.clip("frog_idle", fps: 4)
         hopUp = library.clip("frog_hop", fps: 1, frames: [0])
         hopDown = library.clip("frog_hop", fps: 1, frames: [1])
-        super.init(body: Body(position: position, size: CGSize(width: 14, height: 10)),
+        super.init(body: Body(position: position, size: CGSize(width: 18, height: 13)),
                    defeatClip: library.clip("frog_stun", fps: 8, loops: false))
         animator.play(idle)
     }
@@ -94,14 +94,14 @@ final class Jaguar: Enemy {
 
     init(library: TextureLibrary, position: CGPoint) {
         prowl = library.clip("jaguar_prowl", fps: 10)
-        super.init(body: Body(position: position, size: CGSize(width: 24, height: 16)),
+        super.init(body: Body(position: position, size: CGSize(width: 32, height: 21)),
                    defeatClip: library.clip("jaguar_stun", fps: 6, loops: false))
         animator.play(prowl)
     }
 
     override func think(dt: CGFloat, grid: TileGrid, player: Player) {
         let dx = player.body.position.x - body.position.x
-        let sees = abs(dx) < 110 && abs(player.body.position.y - body.position.y) < 24 && (dx < 0) == (facing < 0)
+        let sees = abs(dx) < 110 && abs(player.body.position.y - body.position.y) < 32 && (dx < 0) == (facing < 0)
         body.velocity.dx = facing * (sees ? 78 : 34)
         body.velocity.dy = max(body.velocity.dy - Tuning.gravity * dt, -Tuning.maxFall)
         if body.onGround, !KinematicPhysics.hasFloorAhead(body, in: grid, direction: facing) { facing = -facing }
@@ -118,7 +118,7 @@ final class Toucan: Enemy {
 
     init(library: TextureLibrary, position: CGPoint) {
         anchor = position
-        super.init(body: Body(position: position, size: CGSize(width: 20, height: 14)),
+        super.init(body: Body(position: position, size: CGSize(width: 25, height: 18)),
                    defeatClip: library.clip("toucan_hit", fps: 7, loops: false))
         animator.play(library.clip("toucan_fly", fps: 12))
     }

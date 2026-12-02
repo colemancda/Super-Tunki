@@ -26,6 +26,7 @@ public final class GameScene: SKScene {
     private var lilies: [LilyPad] = []
     private var checkpoints: [CGPoint] = []
     private var foreground: [SKSpriteNode] = []
+    private var frontNodes: [SKSpriteNode] = []
     private var layers: [ParallaxLayer] = []
     private let goal = SKSpriteNode()
     private var goalPosition = CGPoint.zero
@@ -156,46 +157,109 @@ public final class GameScene: SKScene {
         func group(_ name: String) -> [SKTileGroup] {
             library.frames(name).map { SKTileGroup(tileDefinition: SKTileDefinition(texture: $0, size: CGSize(width: tile, height: tile))) }
         }
-        let grass = group("tile_grass"), soil = group("tile_soil"), stoneTop = group("tile_stone_top"), stone = group("tile_stone")
-        let tileSet = SKTileSet(tileGroups: grass + soil + stoneTop + stone)
-        let map = SKTileMapNode(tileSet: tileSet, columns: level.grid.columns, rows: level.grid.rows,
-                                tileSize: CGSize(width: tile, height: tile))
+        // Ground: the first three rows under a surface come from one seamless ledge strip (24 tiles wide),
+        // deeper rows from one seamless 8x8 earth fill, so no tile repeats in a short checkerboard.
+        // Ruins: 2x2-tile carved blocks (4 designs) laid on an even grid.
+        let top = group("ground_top"), fill = group("ground_fill"), ruin = group("ruin_block")
+        let map = SKTileMapNode(tileSet: SKTileSet(tileGroups: top + fill + ruin), columns: level.grid.columns,
+                                rows: level.grid.rows, tileSize: CGSize(width: tile, height: tile))
         map.anchorPoint = .zero
         map.zPosition = 0
+        let solid: Set<Character> = ["#", "S", "X"]
+        func isSolid(_ c: Int, _ r: Int) -> Bool { solid.contains(level.char(c, r)) }
+        func hash(_ c: Int, _ r: Int) -> Int { ((c &* 73856093) ^ (r &* 19349663)) & 0x7FFF }
+        @discardableResult func sprite(_ name: String, _ frame: Int = 0, anchor: CGPoint, at p: CGPoint, z: CGFloat) -> SKSpriteNode {
+            let node = SKSpriteNode(texture: library.texture(name, frame: frame), size: library.size(name))
+            node.anchorPoint = anchor
+            node.position = p
+            node.zPosition = z
+            world.addChild(node)
+            return node
+        }
         var decorations: [(CGPoint, Int)] = []
         for row in 0..<level.grid.rows {
             for column in 0..<level.grid.columns {
                 let ch = level.char(column, row)
-                let above = level.char(column, row + 1)
-                let covered = above == "#" || above == "S"
-                let hash = (column * 7 + row * 13) & 0xFF
+                let surfaceY = CGFloat(row + 1) * tile
                 switch ch {
                 case "#":
-                    map.setTileGroup(covered ? soil[hash % soil.count] : grass[column % grass.count], forColumn: column, row: row)
-                    if !covered, LevelData.entityChars.contains(above) == false, hash % 5 == 0 {
-                        decorations.append((CGPoint(x: (CGFloat(column) + 0.5) * tile, y: CGFloat(row + 1) * tile - 3), hash))
+                    var depth = 0
+                    while level.char(column, row + depth + 1) == "#" { depth += 1 }
+                    let covered = isSolid(column, row + 1)
+                    // Ground under a stone block or cracked block keeps the ledge's earth band, one row down
+                    if covered, level.char(column, row + 1) != "#" { depth = min(depth + 1, 2) }
+                    if depth < 3 {
+                        map.setTileGroup(top[depth * 24 + column % 24], forColumn: column, row: row)
+                    } else {
+                        // Fill starts right under the ledge band so its top edge always meets the strip's bottom
+                        map.setTileGroup(fill[((depth - 3) % 8) * 8 + column % 8], forColumn: column, row: row)
+                    }
+                    guard !covered else { break }
+                    // Rounded mossy ends where the ledge meets open air, cropped to the ground's thickness
+                    var thickness = 1
+                    while level.char(column, row - thickness) == "#" { thickness += 1 }
+                    for side in [-1, 1] where !isSolid(column + side, row) {
+                        let cap = SKSpriteNode(texture: library.texture("ground_cap", frame: side < 0 ? 0 : 1),
+                                               size: library.size("ground_cap"))
+                        cap.anchorPoint = CGPoint(x: side < 0 ? 0 : 1, y: 1)
+                        let x = side < 0 ? CGFloat(column) * tile - 3 : CGFloat(column + 1) * tile + 3
+                        let crop = SKCropNode()
+                        let visible = CGFloat(thickness) * tile + 6
+                        let mask = SKSpriteNode(color: .white, size: CGSize(width: cap.size.width + 2, height: visible))
+                        mask.anchorPoint = cap.anchorPoint
+                        mask.position = CGPoint(x: side < 0 ? -1 : 1, y: 1)
+                        crop.maskNode = mask
+                        crop.addChild(cap)
+                        crop.position = CGPoint(x: x, y: surfaceY + 1)
+                        crop.zPosition = 1
+                        world.addChild(crop)
+                    }
+                    let h = hash(column, row)
+                    if !LevelData.entityChars.contains(level.char(column, row + 1)) {
+                        if h % 5 == 0 {
+                            decorations.append((CGPoint(x: (CGFloat(column) + 0.5) * tile, y: surfaceY - 3), h))
+                        } else if h % 11 == 3 {
+                            let rock = sprite("boulder", anchor: CGPoint(x: 0.5, y: 0), at: CGPoint(x: (CGFloat(column) + 0.5) * tile, y: surfaceY - 4), z: 4)
+                            rock.setScale(0.7 + CGFloat(h % 3) * 0.15)
+                        }
                     }
                 case "S":
-                    map.setTileGroup(covered ? stone[hash % stone.count] : stoneTop[column % stoneTop.count], forColumn: column, row: row)
+                    let variant = hash(column / 2, row / 2) % 4
+                    let part = column % 2 + (row % 2 == 1 ? 0 : 2)
+                    map.setTileGroup(ruin[variant * 4 + part], forColumn: column, row: row)
+                    guard !isSolid(column, row + 1) else { break }
+                    // Carved lintel with moss on every exposed top, moss rolling over open ends
+                    sprite("ruin_top", column % 4, anchor: CGPoint(x: 0, y: 1), at: CGPoint(x: CGFloat(column) * tile, y: surfaceY + 3), z: 3)
+                    if !isSolid(column - 1, row) {
+                        sprite("ruin_cap", 0, anchor: CGPoint(x: 0, y: 1), at: CGPoint(x: CGFloat(column) * tile - 4, y: surfaceY + 3), z: 4)
+                        if hash(column, row) % 2 == 0, level.char(column, row - 1) == "S" {
+                            sprite("moss_drape", anchor: CGPoint(x: 0.5, y: 1), at: CGPoint(x: CGFloat(column) * tile + 2, y: surfaceY - 2), z: 4)
+                        }
+                    }
+                    if !isSolid(column + 1, row) {
+                        sprite("ruin_cap", 1, anchor: CGPoint(x: 1, y: 1), at: CGPoint(x: CGFloat(column + 1) * tile + 4, y: surfaceY + 3), z: 4)
+                    }
                 default: break
                 }
             }
         }
         world.addChild(map)
 
-        // Logs over each run of one-way tiles
+        // Mossy logs over each run of one-way tiles, roots or moss hanging underneath
         for row in 0..<level.grid.rows {
             var column = 0
             while column < level.grid.columns {
                 guard level.char(column, row) == "=" else { column += 1; continue }
                 var end = column
                 while level.char(end + 1, row) == "=" { end += 1 }
-                let width = CGFloat(end - column + 1) * tile
-                let log = SKSpriteNode(texture: library.texture("log_platform"), size: CGSize(width: width + 6, height: 10))
-                log.anchorPoint = CGPoint(x: 0, y: 1)
-                log.position = CGPoint(x: CGFloat(column) * tile - 3, y: CGFloat(row + 1) * tile + 1)
-                log.zPosition = 2
-                world.addChild(log)
+                let width = CGFloat(end - column + 1) * tile + 10
+                let native = library.size("log_mossy")
+                let log = sprite("log_mossy", anchor: CGPoint(x: 0, y: 1),
+                                 at: CGPoint(x: CGFloat(column) * tile - 5, y: CGFloat(row + 1) * tile + 4), z: 2)
+                log.size = CGSize(width: width, height: min(native.height * width / native.width, 24))
+                let hang = hash(column, row) % 2 == 0 ? "hang_roots" : "hang_moss"
+                sprite(hang, anchor: CGPoint(x: 0.5, y: 1),
+                       at: CGPoint(x: CGFloat(column) * tile + width * 0.6, y: CGFloat(row + 1) * tile - 10), z: 1)
                 column = end + 1
             }
         }
@@ -218,6 +282,37 @@ public final class GameScene: SKScene {
                 foreground.append(plant)
             }
         }
+        buildFrontLayer()
+    }
+
+    /// Dark leaves and branches between the camera and the action, moving faster than the level
+    /// (like the framing foliage in the concept art). They fade while Tunki is behind them.
+    private func buildFrontLayer() {
+        let front = ParallaxLayer(factor: CGVector(dx: 1.35, dy: 1))
+        front.zPosition = 50
+        let span = level.grid.pixelSize.width * 1.35 + Self.logicalSize.width
+        var x: CGFloat = 220
+        var i = 0
+        while x < span {
+            let bush = SKSpriteNode(texture: library.texture("fg_bush", frame: i % 3), size: library.size("fg_bush"))
+            bush.anchorPoint = CGPoint(x: 0.5, y: 0)
+            bush.position = CGPoint(x: x, y: -58 + CGFloat(i % 2) * 6)
+            bush.xScale = i % 2 == 0 ? 1 : -1
+            front.addChild(bush)
+            frontNodes.append(bush)
+            if i % 2 == 0 {
+                let node = SKSpriteNode(texture: library.texture("fg_lianas"), size: library.size("fg_lianas"))
+                node.anchorPoint = CGPoint(x: 0.5, y: 1)
+                node.position = CGPoint(x: x + 260, y: level.grid.pixelSize.height + 8)
+                node.xScale = i % 8 == 4 ? -1 : 1
+                front.addChild(node)
+                frontNodes.append(node)
+            }
+            x += CGFloat([430, 520, 380, 610][i % 4])
+            i += 1
+        }
+        layers.append(front)
+        world.addChild(front)
     }
 
     private func buildEntities() {
@@ -563,6 +658,13 @@ public final class GameScene: SKScene {
         for plant in foreground {
             let target: CGFloat = plant.frame.insetBy(dx: 6, dy: 4).intersects(tunki) ? 0.4 : 1
             plant.alpha += (target - plant.alpha) * 0.15
+        }
+        if let front = layers.last {
+            for node in frontNodes {
+                let rect = node.frame.offsetBy(dx: front.position.x, dy: front.position.y).insetBy(dx: 10, dy: 8)
+                let target: CGFloat = rect.intersects(tunki) ? 0.35 : 1
+                node.alpha += (target - node.alpha) * 0.12
+            }
         }
     }
 

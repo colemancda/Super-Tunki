@@ -10,7 +10,7 @@
         2,
         4
       ],
-      "height": 32
+      "height": 48
     },
     {
       "name": "tunki_walk",
@@ -89,7 +89,7 @@
           262
         ]
       ],
-      "height": 14
+      "height": 18
     },
     {
       "name": "frog_hop",
@@ -123,7 +123,7 @@
         6,
         7
       ],
-      "height": 12
+      "height": 15
     },
     {
       "name": "jaguar_prowl",
@@ -132,7 +132,7 @@
         2,
         4
       ],
-      "height": 22
+      "height": 30
     },
     {
       "name": "jaguar_stun",
@@ -156,7 +156,7 @@
         2,
         4
       ],
-      "height": 24,
+      "height": 30,
       "align": "center"
     },
     {
@@ -181,7 +181,7 @@
         2,
         4
       ],
-      "height": 14,
+      "height": 16,
       "align": "center"
     },
     {
@@ -826,6 +826,320 @@
       ],
       "width": 120,
       "align": "center"
+    },
+    {
+      "name": "ground_top",
+      "src": "Art/Gen/world1/setpieces/ground_v1.png",
+      "rects": [
+        [
+          70,
+          37,
+          1230,
+          143
+        ]
+      ],
+      "wrapX": 60,
+      "size": [
+        384,
+        48
+      ],
+      "cut": [
+        24,
+        3
+      ],
+      "solid": true
+    },
+    {
+      "name": "ground_fill",
+      "src": "Art/Gen/world1/setpieces/ground_v1.png",
+      "rects": [
+        [
+          50,
+          224,
+          532,
+          503
+        ]
+      ],
+      "wrapX": 50,
+      "wrapY": 50,
+      "size": [
+        128,
+        128
+      ],
+      "cut": [
+        8,
+        8
+      ],
+      "solid": true
+    },
+    {
+      "name": "ground_cap",
+      "src": "Art/Gen/world1/setpieces/ground_v1.png",
+      "rects": [
+        [
+          630,
+          220,
+          130,
+          236
+        ],
+        [
+          1204,
+          220,
+          130,
+          236
+        ]
+      ],
+      "height": 79
+    },
+    {
+      "name": "ruin_block",
+      "src": "Art/Gen/world1/setpieces/ruins_v1.png",
+      "rects": [
+        [
+          68,
+          42,
+          132,
+          127
+        ],
+        [
+          200,
+          42,
+          132,
+          127
+        ],
+        [
+          68,
+          169,
+          132,
+          127
+        ],
+        [
+          200,
+          169,
+          132,
+          127
+        ],
+        [
+          332,
+          42,
+          132,
+          127
+        ],
+        [
+          464,
+          42,
+          132,
+          127
+        ],
+        [
+          332,
+          169,
+          132,
+          127
+        ],
+        [
+          464,
+          169,
+          132,
+          127
+        ],
+        [
+          68,
+          296,
+          132,
+          129
+        ],
+        [
+          200,
+          296,
+          132,
+          129
+        ],
+        [
+          68,
+          425,
+          132,
+          129
+        ],
+        [
+          200,
+          425,
+          132,
+          129
+        ],
+        [
+          332,
+          296,
+          132,
+          129
+        ],
+        [
+          464,
+          296,
+          132,
+          129
+        ],
+        [
+          332,
+          425,
+          132,
+          129
+        ],
+        [
+          464,
+          425,
+          132,
+          129
+        ]
+      ],
+      "size": [
+        16,
+        16
+      ],
+      "solid": true
+    },
+    {
+      "name": "ruin_top",
+      "src": "Art/Gen/world1/setpieces/ruins_v1.png",
+      "rects": [
+        [
+          668,
+          142,
+          700,
+          200
+        ]
+      ],
+      "wrapX": 60,
+      "size": [
+        64,
+        22
+      ],
+      "cut": [
+        4,
+        1
+      ]
+    },
+    {
+      "name": "ruin_cap",
+      "src": "Art/Gen/world1/setpieces/ruins_v1.png",
+      "rects": [
+        [
+          54,
+          594,
+          127,
+          148
+        ],
+        [
+          492,
+          594,
+          128,
+          148
+        ]
+      ],
+      "height": 16
+    },
+    {
+      "name": "moss_drape",
+      "src": "Art/Gen/world1/setpieces/ruins_v1.png",
+      "rects": [
+        [
+          682,
+          395,
+          160,
+          359
+        ]
+      ],
+      "height": 40
+    },
+    {
+      "name": "log_mossy",
+      "src": "Art/Gen/world1/setpieces/ruins_v1.png",
+      "rects": [
+        [
+          860,
+          478,
+          516,
+          184
+        ]
+      ],
+      "width": 80
+    },
+    {
+      "name": "hang_moss",
+      "src": "Art/Gen/world1/setpieces/ground_v1.png",
+      "rects": [
+        [
+          639,
+          502,
+          250,
+          226
+        ]
+      ],
+      "height": 24
+    },
+    {
+      "name": "hang_roots",
+      "src": "Art/Gen/world1/setpieces/ground_v1.png",
+      "rects": [
+        [
+          943,
+          502,
+          164,
+          226
+        ]
+      ],
+      "height": 24
+    },
+    {
+      "name": "boulder",
+      "src": "Art/Gen/world1/setpieces/ground_v1.png",
+      "rects": [
+        [
+          1135,
+          522,
+          195,
+          198
+        ]
+      ],
+      "height": 22
+    },
+    {
+      "name": "fg_lianas",
+      "src": "Art/Gen/world1/parallax/front_frame_v1.png",
+      "rects": [
+        [
+          780,
+          0,
+          596,
+          393
+        ]
+      ],
+      "height": 130
+    },
+    {
+      "name": "fg_bush",
+      "src": "Art/Gen/world1/parallax/front_frame_v1.png",
+      "rects": [
+        [
+          11,
+          438,
+          434,
+          322
+        ],
+        [
+          488,
+          381,
+          430,
+          379
+        ],
+        [
+          963,
+          427,
+          413,
+          333
+        ]
+      ],
+      "height": 90
     }
   ]
 }
