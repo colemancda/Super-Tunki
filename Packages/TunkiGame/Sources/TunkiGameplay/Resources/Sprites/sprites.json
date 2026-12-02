@@ -1,0 +1,257 @@
+{
+  "bg_canopy" : {
+    "count" : 1,
+    "h" : 270,
+    "w" : 480
+  },
+  "bg_liana" : {
+    "count" : 1,
+    "h" : 110,
+    "w" : 174
+  },
+  "bg_sky" : {
+    "count" : 1,
+    "h" : 270,
+    "w" : 480
+  },
+  "bg_tree" : {
+    "count" : 4,
+    "h" : 260,
+    "w" : 132
+  },
+  "coin" : {
+    "count" : 8,
+    "h" : 14,
+    "w" : 14
+  },
+  "deco_ferns" : {
+    "count" : 3,
+    "h" : 16,
+    "w" : 30
+  },
+  "fg_plant" : {
+    "count" : 8,
+    "h" : 46,
+    "w" : 48
+  },
+  "frog_hop" : {
+    "count" : 2,
+    "h" : 26,
+    "w" : 20
+  },
+  "frog_idle" : {
+    "count" : 4,
+    "h" : 14,
+    "w" : 18
+  },
+  "frog_stun" : {
+    "count" : 4,
+    "h" : 14,
+    "w" : 16
+  },
+  "heart" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 14
+  },
+  "hud_coin" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 12
+  },
+  "hud_disc" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 12
+  },
+  "hud_disc_empty" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 12
+  },
+  "hud_heart_empty" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 12
+  },
+  "hud_heart_full" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 12
+  },
+  "hud_heart_half" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 12
+  },
+  "hud_meter" : {
+    "count" : 1,
+    "h" : 18,
+    "w" : 84
+  },
+  "hud_meter_seg" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 16
+  },
+  "hud_portrait" : {
+    "count" : 1,
+    "h" : 18,
+    "w" : 18
+  },
+  "hud_tumi" : {
+    "count" : 1,
+    "h" : 16,
+    "w" : 6
+  },
+  "hud_tumi_empty" : {
+    "count" : 1,
+    "h" : 16,
+    "w" : 6
+  },
+  "jaguar_prowl" : {
+    "count" : 8,
+    "h" : 22,
+    "w" : 30
+  },
+  "jaguar_stun" : {
+    "count" : 4,
+    "h" : 30,
+    "w" : 26
+  },
+  "lily" : {
+    "count" : 1,
+    "h" : 28,
+    "w" : 44
+  },
+  "log_platform" : {
+    "count" : 1,
+    "h" : 8,
+    "w" : 48
+  },
+  "sun_disc" : {
+    "count" : 1,
+    "h" : 28,
+    "w" : 28
+  },
+  "tile_crack" : {
+    "count" : 1,
+    "h" : 16,
+    "w" : 16
+  },
+  "tile_grass" : {
+    "count" : 4,
+    "h" : 16,
+    "w" : 16
+  },
+  "tile_soil" : {
+    "count" : 4,
+    "h" : 16,
+    "w" : 16
+  },
+  "tile_stone" : {
+    "count" : 3,
+    "h" : 16,
+    "w" : 16
+  },
+  "tile_stone_top" : {
+    "count" : 3,
+    "h" : 16,
+    "w" : 16
+  },
+  "toucan_fly" : {
+    "count" : 8,
+    "h" : 28,
+    "w" : 32
+  },
+  "toucan_hit" : {
+    "count" : 3,
+    "h" : 32,
+    "w" : 32
+  },
+  "tunki_dash" : {
+    "count" : 8,
+    "h" : 34,
+    "w" : 34
+  },
+  "tunki_glide" : {
+    "count" : 8,
+    "h" : 30,
+    "w" : 32
+  },
+  "tunki_hurt" : {
+    "count" : 8,
+    "h" : 34,
+    "w" : 34
+  },
+  "tunki_idle" : {
+    "count" : 8,
+    "h" : 34,
+    "w" : 34
+  },
+  "tunki_jump" : {
+    "count" : 8,
+    "h" : 36,
+    "w" : 34
+  },
+  "tunki_walk" : {
+    "count" : 8,
+    "h" : 34,
+    "w" : 34
+  },
+  "ui_button" : {
+    "count" : 1,
+    "h" : 30,
+    "w" : 120
+  },
+  "ui_button_down" : {
+    "count" : 1,
+    "h" : 32,
+    "w" : 94
+  },
+  "ui_button_hi" : {
+    "count" : 1,
+    "h" : 34,
+    "w" : 122
+  },
+  "ui_cursor" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 16
+  },
+  "ui_logo" : {
+    "count" : 1,
+    "h" : 146,
+    "w" : 300
+  },
+  "ui_panel" : {
+    "count" : 1,
+    "h" : 158,
+    "w" : 160
+  },
+  "ui_slider" : {
+    "count" : 1,
+    "h" : 24,
+    "w" : 120
+  },
+  "ui_title_art" : {
+    "count" : 1,
+    "h" : 270,
+    "w" : 480
+  },
+  "ui_toggle_off" : {
+    "count" : 1,
+    "h" : 12,
+    "w" : 12
+  },
+  "ui_toggle_on" : {
+    "count" : 1,
+    "h" : 14,
+    "w" : 14
+  },
+  "vines" : {
+    "count" : 8,
+    "h" : 42,
+    "w" : 34
+  }
+}

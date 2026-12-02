@@ -1,0 +1,231 @@
+{
+  "world": 1,
+  "biome": "Selva Alta (Amazon cloud forest)",
+  "created": "2026-12-02",
+  "tool": "meshy_image_to_image",
+  "assets": [
+    {
+      "kind": "parallax z-70 sky+far ridges",
+      "file": "Art/Gen/world1/parallax/sky_ridges_v1.png",
+      "task_id": "01a23717-7f7b-75bd-bd90-6598c763de2a",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick",
+      "notes": "Opaque teal sky, soft clouds, 3 misty ridge bands. Has dither bands near the top; wrap seam not yet fixed."
+    },
+    {
+      "kind": "parallax z-30 far canopy",
+      "file": "Art/Gen/world1/parallax/far_canopy_v1.png",
+      "task_id": "01a23717-8a90-7719-8914-3ef945b6f862",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick",
+      "notes": "Hazy teal tree-line silhouettes over a mist base, magenta above. Needs a wrapfix pass."
+    },
+    {
+      "kind": "parallax z-20 mid trees (sprites)",
+      "file": "Art/Gen/world1/parallax/mid_trees_v1.png",
+      "task_id": "01a23717-9386-722d-aca9-1cd3620ae9d2",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick",
+      "notes": "Giant buttress trunk with lianas, orchid trunk, 2 palms (one Iriartea with stilt roots), liana curtain, mossy branch plus 2 stubs."
+    },
+    {
+      "kind": "parallax z+20 foreground plants",
+      "file": "Art/Gen/world1/parallax/foreground_plants_v1.png",
+      "task_id": "01a23717-9c4a-70bc-b7c2-052b7f5ba417",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick",
+      "notes": "Fern, monstera, pink orchid, red bromeliad, yellow orchid, heliconia, banana leaf, grass tuft."
+    },
+    {
+      "kind": "tileset jungle ground",
+      "file": "Art/Gen/world1/tiles/jungle_ground_v1.png",
+      "task_id": "01a23717-a4d8-7536-949e-b8f13061156b",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png",
+        "Art/Refs/world1/w1_ruin_block.png"
+      ],
+      "status": "partial",
+      "notes": "Grass tops with ferns, root-soil fills, walls, 45-degree slopes, 3 mossy-log one-way platforms, rock. Irregular layout with dark-purple empty cells; slice by hand."
+    },
+    {
+      "kind": "tileset temple stone",
+      "file": "Art/Gen/world1/tiles/temple_stone_v1.png",
+      "task_id": "01a23717-ae62-74d3-b14d-d5ddc748fff8",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png",
+        "Art/Refs/world1/w1_ruin_block.png"
+      ],
+      "status": "pick",
+      "notes": "Chav\u00edn greca stonework: mossy tops, brick and greca fills, edges, 2 pillars, cracked breakable block, ledge strip, moss curtain. A few ghost-magenta cells to drop."
+    },
+    {
+      "kind": "props gameplay",
+      "file": "Art/Gen/world1/props/gameplay_props_v1.png",
+      "task_id": "01a23717-b802-74f1-816c-32ab56247e7a",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png",
+        "Art/Refs/world1/w1_ruin_block.png"
+      ],
+      "status": "pick",
+      "notes": "Long and short swing lianas, mossy branch, carved pillar, cabeza clava head, hollow log, Victoria amazonica lily pad, mossy boulder."
+    },
+    {
+      "kind": "props waterfall anim",
+      "file": "Art/Gen/world1/props/waterfall_v1.png",
+      "task_id": "01a23719-4c1f-7790-8e9f-c7016902e11b",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "rejected",
+      "notes": "8 frames, but 3/4 isometric block rather than side view, and foam jumps between frames: jittery loop. Regenerate or replace with a scrolling water shader."
+    },
+    {
+      "kind": "props waterfall anim",
+      "file": "Art/Gen/world1/props/waterfall_v2.png",
+      "task_id": "01a2371b-c56e-7029-a7db-893efba2c344",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick",
+      "notes": "Flat side view, identical outline in all 8 frames; streaks shift and foam bubbles. Subtle motion; tiles vertically for taller falls."
+    },
+    {
+      "kind": "item Inti coin spin",
+      "file": "Art/Gen/world1/items/inti_coin_spin_v1.png",
+      "task_id": "01a2371b-cd76-72b8-ac1f-9993e19e6eef",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick",
+      "notes": "8-frame spin: front, turning, edge-on x2, plain back, turning, front with sparkle."
+    },
+    {
+      "kind": "items power-ups",
+      "file": "Art/Gen/world1/items/powerups_v1.png",
+      "task_id": "01a2371b-d5a1-71b4-a1b7-3d97f406367d",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "partial",
+      "notes": "Use Golden Tumi, Rocoto, Quinoa Feather, Tunki 1-up heart. The 4 Sun Disc quarters do not fit together; replaced by sun_disc_v1. Cells have slightly different magenta tints."
+    },
+    {
+      "kind": "item Sun Disc (whole)",
+      "file": "Art/Gen/world1/items/sun_disc_v1.png",
+      "task_id": "01a2371c-f2fc-7390-bac7-1f59b5024645",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Gen/world1/items/powerups_v1.png"
+      ],
+      "status": "pick",
+      "notes": "Symmetric disc with sun face, rays, greca ring and 4 turquoise gems. Cut into exact quarters in items/sun_disc_quarters/ (512 px each), so the 4 fragments assemble perfectly."
+    },
+    {
+      "kind": "hazard shadow-vines + burn",
+      "file": "Art/Gen/world1/hazards/shadow_vines_burn_v1.png",
+      "task_id": "01a2371b-ddbe-77c7-8242-c8255a8528f1",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/world1/w1_scene_nohud.png"
+      ],
+      "status": "pick (minor fix)",
+      "notes": "Frames 1-2 idle with violet eyes; 3-5 golden fire spreads; 6-8 crumble to embers and sparkles, but these drift to the top of the cell, so re-anchor them. The violet glow sits close to magenta; check the key."
+    },
+    {
+      "kind": "temple bg back wall",
+      "file": "Art/Gen/world1/temple/back_wall_v1.png",
+      "task_id": "01a23721-3931-72de-bda7-e4e29dbf09f7",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Gen/world1/tiles/temple_stone_v1.png",
+        "Art/Refs/world1/w1_ruin_block.png"
+      ],
+      "status": "pick",
+      "notes": "Carved wall with niches, greca friezes, roots and a feline-serpent relief under a light shaft. Not tileable (centred relief, dark vignette edges): use it as a room centrepiece and build a tileable strip from the side panels."
+    },
+    {
+      "kind": "temple mid objects",
+      "file": "Art/Gen/world1/temple/mid_columns_v1.png",
+      "task_id": "01a23721-40fc-776a-952a-173f44c8cc67",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Gen/world1/tiles/temple_stone_v1.png"
+      ],
+      "status": "pick",
+      "notes": "Carved column, broken column with rubble, doorway into darkness, Lanz\u00f3n-style stela, hanging root curtain."
+    },
+    {
+      "kind": "temple interior tileset",
+      "file": "Art/Gen/world1/temple/interior_tiles_v1.png",
+      "task_id": "01a23721-4949-70f8-892d-5e3dfd646249",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Gen/world1/tiles/temple_stone_v1.png"
+      ],
+      "status": "pick",
+      "notes": "Cool blue-grey recolour of the exterior set's layout, plus stairs, floor and ceiling spikes, cracked block and pressure plate. Some ghost-magenta cells. Spikes vanish in darkness: give hazards a self-lit rim or exempt them from the mask."
+    },
+    {
+      "kind": "temple torch sconce anim",
+      "file": "Art/Gen/world1/temple/torch_sconce_v1.png",
+      "task_id": "01a23721-5064-75f8-a53e-71671543364d",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Gen/world1/tiles/temple_stone_v1.png"
+      ],
+      "status": "pick",
+      "notes": "Unlit with smoke (1-2), spark (3), flare (4), burning loop (5-8). The sconce stone lightens when lit."
+    },
+    {
+      "kind": "temple gameplay props",
+      "file": "Art/Gen/world1/temple/props_v1.png",
+      "task_id": "01a23721-57da-7243-a3f2-2ca5834af38e",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Gen/world1/tiles/temple_stone_v1.png",
+        "Art/Gen/world1/items/sun_disc_v1.png"
+      ],
+      "status": "pick (minor fix)",
+      "notes": "Dart totem, dart, brazier unlit and lit, sun-door gate, sun mirror, cabeza clava wall block, hanging weight. Greener stone than the interior tiles (recolour). The lit brazier glow and gate sides carry magenta fringe."
+    }
+  ],
+  "mockup": "Art/Gen/world1/w1_mockup_v1.png (scratch composite of the picks plus Tunki idle)",
+  "temple_mockup": "Art/Gen/world1/temple/temple_mockup_v1.png (scratch composite with simulated darkness mask and light holes)"
+}

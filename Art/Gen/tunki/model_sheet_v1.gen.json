@@ -1,0 +1,28 @@
+{
+  "asset": "tunki",
+  "clip": "model_sheet",
+  "version": 1,
+  "status": "superseded",
+  "tool": "meshy_image_to_image",
+  "task_id": "01a236e4-0761-710e-a902-22cb63626e6c",
+  "ai_model": "nano-banana-pro",
+  "aspect_ratio": "16:9",
+  "credits": 9,
+  "created": "2026-12-02",
+  "references": [
+    "Art/Refs/tunki/tunki_title_crop.png"
+  ],
+  "output": "Art/Gen/tunki/model_sheet_v1.png",
+  "output_size": [
+    1376,
+    768
+  ],
+  "prompt": "Character model sheet for a 16-bit SNES-era pixel art platformer hero, based exactly on the bird in the reference image: \"Tunki\", an Andean cock-of-the-rock. Keep his exact design: bright scarlet-orange body and head, oversized smooth rounded orange crest covering the top of the head, a tied tan cloth headband around the crest with two short trailing tails at the back of the head, small round black eye with white highlight, short yellow-orange beak, black wings and black tail with dark grey feather edging, orange legs and feet. Cute, chunky, heroic proportions.\n\nShow the same character six times in one row, evenly spaced, all at the identical scale, standing on the same invisible baseline, every pose facing right in side view: 1) neutral standing idle side view, 2) front view, 3) back view, 4) running mid-stride, 5) gliding with both black-and-orange wings fully spread, 6) crest-dash: leaning forward horizontally, crest thrust ahead like a battering ram.\n\nStyle: crisp hard-edged pixel art on a clear pixel grid, no anti-aliasing, no gradients, no blur, limited palette of about 16 colors, 3 shade steps per color with light from the top-left, 1-pixel dark outline around the character. Background: flat solid magenta #FF00FF everywhere, no ground, no shadows, no scenery, no sun disc, no text, no labels, no UI.",
+  "review_notes": [
+    "On-model in all 7 figures: crest, headband with tails, black wings and tail, orange legs",
+    "Asked for 6 poses in one row; got 7 in two rows (an extra run pose)",
+    "Glide shows one wing raised, and its feathers are orange, not black-and-orange",
+    "Crest-dash is a forward lean, not a horizontal ram pose",
+    "Pseudo-pixel grid with soft edges, as expected: needs the pixelize step"
+  ]
+}

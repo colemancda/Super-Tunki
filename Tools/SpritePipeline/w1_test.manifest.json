@@ -1,0 +1,831 @@
+{
+  "out": "Packages/TunkiGame/Sources/TunkiGameplay/Resources/Sprites",
+  "pxPerUnit": 4,
+  "contactSheet": "Art/Build/w1_test_contact_sheet.png",
+  "sprites": [
+    {
+      "name": "tunki_idle",
+      "src": "Art/Gen/tunki/anim/idle_v2.png",
+      "grid": [
+        2,
+        4
+      ],
+      "height": 32
+    },
+    {
+      "name": "tunki_walk",
+      "src": "Art/Gen/tunki/anim/run_v4.png",
+      "grid": [
+        2,
+        4
+      ],
+      "scaleOf": "tunki_idle"
+    },
+    {
+      "name": "tunki_jump",
+      "src": "Art/Gen/tunki/anim/jump_v2.png",
+      "grid": [
+        2,
+        4
+      ],
+      "scaleOf": "tunki_idle"
+    },
+    {
+      "name": "tunki_glide",
+      "src": "Art/Gen/tunki/anim/glide_v3.png",
+      "grid": [
+        2,
+        4
+      ],
+      "scaleOf": "tunki_idle",
+      "align": "center"
+    },
+    {
+      "name": "tunki_dash",
+      "src": "Art/Gen/tunki/anim/crest_dash_v2.png",
+      "grid": [
+        2,
+        4
+      ],
+      "scaleOf": "tunki_idle",
+      "align": "center"
+    },
+    {
+      "name": "tunki_hurt",
+      "src": "Art/Gen/tunki/anim/hurt_defeat_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "scaleOf": "tunki_idle",
+      "align": "center"
+    },
+    {
+      "name": "frog_idle",
+      "src": "Art/Gen/enemies/dart_frog/anim/idle_hop_v1.png",
+      "rects": [
+        [
+          5,
+          20,
+          340,
+          262
+        ],
+        [
+          348,
+          20,
+          340,
+          262
+        ],
+        [
+          690,
+          20,
+          345,
+          262
+        ],
+        [
+          1035,
+          20,
+          340,
+          262
+        ]
+      ],
+      "height": 14
+    },
+    {
+      "name": "frog_hop",
+      "src": "Art/Gen/enemies/dart_frog/anim/idle_hop_v1.png",
+      "rects": [
+        [
+          345,
+          292,
+          345,
+          470
+        ],
+        [
+          700,
+          305,
+          335,
+          400
+        ]
+      ],
+      "scaleOf": "frog_idle"
+    },
+    {
+      "name": "frog_stun",
+      "src": "Art/Gen/enemies/dart_frog/anim/glow_stunned_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "height": 12
+    },
+    {
+      "name": "jaguar_prowl",
+      "src": "Art/Gen/enemies/jaguar_cub/anim/prowl_v2.png",
+      "grid": [
+        2,
+        4
+      ],
+      "height": 22
+    },
+    {
+      "name": "jaguar_stun",
+      "src": "Art/Gen/enemies/jaguar_cub/anim/idle_stunned_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "frames": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "scaleOf": "jaguar_prowl"
+    },
+    {
+      "name": "toucan_fly",
+      "src": "Art/Gen/enemies/toucan/anim/fly_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "height": 24,
+      "align": "center"
+    },
+    {
+      "name": "toucan_hit",
+      "src": "Art/Gen/enemies/toucan/anim/perch_bounced_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "frames": [
+        4,
+        5,
+        6
+      ],
+      "scaleOf": "toucan_fly",
+      "align": "center"
+    },
+    {
+      "name": "coin",
+      "src": "Art/Gen/world1/items/inti_coin_spin_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "height": 14,
+      "align": "center"
+    },
+    {
+      "name": "heart",
+      "src": "Art/Gen/world1/items/powerups_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "frames": [
+        3
+      ],
+      "height": 12,
+      "align": "center"
+    },
+    {
+      "name": "sun_disc",
+      "src": "Art/Gen/world1/items/sun_disc_v1.png",
+      "rects": [
+        [
+          0,
+          0,
+          1024,
+          1024
+        ]
+      ],
+      "height": 28,
+      "align": "center"
+    },
+    {
+      "name": "vines",
+      "src": "Art/Gen/world1/hazards/shadow_vines_burn_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "height": 40
+    },
+    {
+      "name": "lily",
+      "src": "Art/Gen/world1/props/gameplay_props_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "frames": [
+        6
+      ],
+      "width": 44
+    },
+    {
+      "name": "tile_grass",
+      "src": "Art/Gen/world1/tiles/jungle_ground_v1.png",
+      "rects": [
+        [
+          617,
+          70,
+          70,
+          76
+        ],
+        [
+          687,
+          70,
+          70,
+          76
+        ],
+        [
+          470,
+          70,
+          70,
+          76
+        ],
+        [
+          540,
+          70,
+          70,
+          76
+        ]
+      ],
+      "size": [
+        16,
+        16
+      ],
+      "inset": [
+        3,
+        0
+      ],
+      "solid": true
+    },
+    {
+      "name": "tile_soil",
+      "src": "Art/Gen/world1/tiles/jungle_ground_v1.png",
+      "rects": [
+        [
+          775,
+          165,
+          68,
+          68
+        ],
+        [
+          840,
+          230,
+          68,
+          68
+        ],
+        [
+          290,
+          640,
+          68,
+          68
+        ],
+        [
+          430,
+          640,
+          68,
+          68
+        ]
+      ],
+      "size": [
+        16,
+        16
+      ],
+      "inset": [
+        3,
+        3
+      ],
+      "solid": true
+    },
+    {
+      "name": "tile_stone_top",
+      "src": "Art/Gen/world1/tiles/temple_stone_v1.png",
+      "rects": [
+        [
+          262,
+          16,
+          108,
+          112
+        ],
+        [
+          478,
+          16,
+          108,
+          112
+        ],
+        [
+          694,
+          16,
+          108,
+          112
+        ]
+      ],
+      "size": [
+        16,
+        16
+      ],
+      "inset": [
+        3,
+        0
+      ],
+      "solid": true
+    },
+    {
+      "name": "tile_stone",
+      "src": "Art/Gen/world1/tiles/temple_stone_v1.png",
+      "rects": [
+        [
+          262,
+          140,
+          108,
+          108
+        ],
+        [
+          478,
+          140,
+          108,
+          108
+        ],
+        [
+          262,
+          262,
+          108,
+          108
+        ]
+      ],
+      "size": [
+        16,
+        16
+      ],
+      "inset": [
+        3,
+        3
+      ],
+      "solid": true
+    },
+    {
+      "name": "tile_crack",
+      "src": "Art/Gen/world1/tiles/temple_stone_v1.png",
+      "rects": [
+        [
+          575,
+          462,
+          180,
+          172
+        ]
+      ],
+      "size": [
+        16,
+        16
+      ]
+    },
+    {
+      "name": "log_platform",
+      "src": "Art/Gen/world1/tiles/jungle_ground_v1.png",
+      "rects": [
+        [
+          150,
+          383,
+          302,
+          46
+        ]
+      ],
+      "size": [
+        48,
+        8
+      ]
+    },
+    {
+      "name": "deco_ferns",
+      "src": "Art/Gen/world1/tiles/jungle_ground_v1.png",
+      "rects": [
+        [
+          615,
+          2,
+          145,
+          72
+        ],
+        [
+          465,
+          2,
+          145,
+          72
+        ],
+        [
+          920,
+          160,
+          150,
+          72
+        ]
+      ],
+      "height": 14
+    },
+    {
+      "name": "bg_sky",
+      "src": "Art/Gen/world1/parallax/sky_ridges_v1.png",
+      "rects": [
+        [
+          0,
+          0,
+          1376,
+          768
+        ]
+      ],
+      "size": [
+        480,
+        270
+      ],
+      "opaque": true
+    },
+    {
+      "name": "bg_canopy",
+      "src": "Art/Gen/world1/parallax/far_canopy_v1.png",
+      "rects": [
+        [
+          0,
+          0,
+          1376,
+          768
+        ]
+      ],
+      "size": [
+        480,
+        270
+      ]
+    },
+    {
+      "name": "bg_tree",
+      "src": "Art/Gen/world1/parallax/mid_trees_v1.png",
+      "rects": [
+        [
+          0,
+          0,
+          400,
+          768
+        ],
+        [
+          410,
+          10,
+          175,
+          755
+        ],
+        [
+          585,
+          290,
+          205,
+          475
+        ],
+        [
+          580,
+          20,
+          210,
+          262
+        ]
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "height": 260
+    },
+    {
+      "name": "bg_liana",
+      "src": "Art/Gen/world1/parallax/mid_trees_v1.png",
+      "rects": [
+        [
+          810,
+          10,
+          530,
+          335
+        ]
+      ],
+      "height": 110
+    },
+    {
+      "name": "fg_plant",
+      "src": "Art/Gen/world1/parallax/foreground_plants_v1.png",
+      "grid": [
+        2,
+        4
+      ],
+      "height": 40
+    },
+    {
+      "name": "ui_logo",
+      "src": "Art/Gen/ui/logo_v1.png",
+      "rects": [
+        [
+          0,
+          0,
+          1376,
+          768
+        ]
+      ],
+      "width": 300,
+      "align": "center"
+    },
+    {
+      "name": "ui_title_art",
+      "src": "Art/Gen/ui/title_art_v1.png",
+      "rects": [
+        [
+          0,
+          0,
+          1376,
+          768
+        ]
+      ],
+      "size": [
+        480,
+        270
+      ],
+      "opaque": true
+    },
+    {
+      "name": "hud_heart_full",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          35,
+          35,
+          185,
+          175
+        ]
+      ],
+      "height": 11,
+      "align": "center"
+    },
+    {
+      "name": "hud_heart_half",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          245,
+          35,
+          190,
+          175
+        ]
+      ],
+      "scaleOf": "hud_heart_full",
+      "align": "center"
+    },
+    {
+      "name": "hud_heart_empty",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          465,
+          35,
+          185,
+          175
+        ]
+      ],
+      "scaleOf": "hud_heart_full",
+      "align": "center"
+    },
+    {
+      "name": "hud_coin",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          710,
+          35,
+          180,
+          175
+        ]
+      ],
+      "height": 11,
+      "align": "center"
+    },
+    {
+      "name": "hud_tumi",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          985,
+          15,
+          150,
+          375
+        ]
+      ],
+      "height": 15,
+      "align": "center"
+    },
+    {
+      "name": "hud_tumi_empty",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          1195,
+          15,
+          145,
+          375
+        ]
+      ],
+      "scaleOf": "hud_tumi",
+      "align": "center"
+    },
+    {
+      "name": "hud_portrait",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          35,
+          250,
+          245,
+          245
+        ]
+      ],
+      "height": 18,
+      "align": "center"
+    },
+    {
+      "name": "hud_disc",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          335,
+          255,
+          240,
+          240
+        ]
+      ],
+      "height": 12,
+      "align": "center"
+    },
+    {
+      "name": "hud_disc_empty",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          640,
+          260,
+          235,
+          230
+        ]
+      ],
+      "scaleOf": "hud_disc",
+      "align": "center"
+    },
+    {
+      "name": "hud_meter",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          35,
+          525,
+          1040,
+          215
+        ]
+      ],
+      "width": 84,
+      "align": "center"
+    },
+    {
+      "name": "hud_meter_seg",
+      "src": "Art/Gen/ui/hud_icons_v1.png",
+      "rects": [
+        [
+          1140,
+          568,
+          180,
+          130
+        ]
+      ],
+      "scaleOf": "hud_meter",
+      "align": "center"
+    },
+    {
+      "name": "ui_panel",
+      "src": "Art/Gen/ui/menu_kit_v1.png",
+      "rects": [
+        [
+          20,
+          20,
+          745,
+          725
+        ]
+      ],
+      "width": 160,
+      "align": "center",
+      "defringe": 4
+    },
+    {
+      "name": "ui_button",
+      "src": "Art/Gen/ui/menu_kit_v1.png",
+      "rects": [
+        [
+          820,
+          25,
+          535,
+          135
+        ]
+      ],
+      "width": 120,
+      "align": "center",
+      "defringe": 4
+    },
+    {
+      "name": "ui_button_hi",
+      "src": "Art/Gen/ui/menu_kit_v1.png",
+      "rects": [
+        [
+          818,
+          185,
+          545,
+          145
+        ]
+      ],
+      "scaleOf": "ui_button",
+      "align": "center",
+      "defringe": 4
+    },
+    {
+      "name": "ui_button_down",
+      "src": "Art/Gen/ui/menu_kit_v1.png",
+      "rects": [
+        [
+          872,
+          352,
+          412,
+          135
+        ]
+      ],
+      "scaleOf": "ui_button",
+      "align": "center",
+      "defringe": 4
+    },
+    {
+      "name": "ui_cursor",
+      "src": "Art/Gen/ui/menu_kit_v1.png",
+      "rects": [
+        [
+          845,
+          515,
+          140,
+          100
+        ]
+      ],
+      "width": 16,
+      "align": "center",
+      "defringe": 4
+    },
+    {
+      "name": "ui_toggle_off",
+      "src": "Art/Gen/ui/menu_kit_v1.png",
+      "rects": [
+        [
+          1065,
+          515,
+          110,
+          110
+        ]
+      ],
+      "height": 12,
+      "align": "center"
+    },
+    {
+      "name": "ui_toggle_on",
+      "src": "Art/Gen/ui/menu_kit_v1.png",
+      "rects": [
+        [
+          1197,
+          512,
+          115,
+          115
+        ]
+      ],
+      "scaleOf": "ui_toggle_off",
+      "align": "center"
+    },
+    {
+      "name": "ui_slider",
+      "src": "Art/Gen/ui/menu_kit_v1.png",
+      "rects": [
+        [
+          790,
+          628,
+          560,
+          110
+        ]
+      ],
+      "width": 120,
+      "align": "center"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "asset": "tunki",
+  "reference_sheet": "Art/Gen/tunki/model_sheet_v4.png",
+  "layout": "2 rows x 4 columns, 8 frames, read left-to-right then top-to-bottom, 1376x768, magenta background",
+  "tool": "meshy_image_to_image",
+  "ai_model": "nano-banana-2",
+  "credits_each": 6,
+  "created": "2026-12-02",
+  "lesson": "With the whole v3 sheet as reference (input_task_id), the bottom row copies v3's jump/glide/dash/land silhouettes. A single cropped figure as reference (Art/Refs/tunki/tunki_v3_idle.png) gives consistent frames that follow the prompt.",
+  "strips": [
+    {
+      "clip": "run",
+      "version": 1,
+      "file": "run_v1.png",
+      "task_id": "01a236eb-aca8-750b-ba6b-8dcbb3cc9ac5",
+      "references": [
+        "task:01a236e7-10bc-72be-878c-14198f9170d6 (v3 sheet)"
+      ],
+      "status": "rejected",
+      "notes": "Asked for 6 frames in one row; got 2x4. Bottom row drifts into flapping."
+    },
+    {
+      "clip": "run",
+      "version": 2,
+      "file": "run_v2.png",
+      "task_id": "01a236ec-96fb-74b9-8df7-4c2f34fc4347",
+      "references": [
+        "task:01a236e7-10bc-72be-878c-14198f9170d6 (v3 sheet)"
+      ],
+      "status": "alternate",
+      "notes": "Wings folded throughout; frames 1, 2 and 5 are nearly standing, weak leg motion."
+    },
+    {
+      "clip": "run",
+      "version": 3,
+      "file": "run_v3.png",
+      "task_id": "01a236ee-016f-7687-9eb3-bb662666e648",
+      "references": [
+        "Art/Refs/tunki/tunki_v3_idle.png"
+      ],
+      "status": "superseded (old pigeon-like design, black eyes)",
+      "notes": "Very consistent; 4 distinct leg poses, repeated in row 2, so use as a 4-frame loop (frames 1-4). Upright, little forward lean."
+    },
+    {
+      "clip": "idle",
+      "version": 1,
+      "file": "idle_v1.png",
+      "task_id": "01a236ec-9bb4-71aa-b331-28db74709ce8",
+      "references": [
+        "task:01a236e7-10bc-72be-878c-14198f9170d6 (v3 sheet)"
+      ],
+      "status": "superseded (old pigeon-like design, black eyes)",
+      "notes": "Frames 1-4 make a subtle breathing loop; frame 7 is a blink. Frames 5, 6 and 8 copy the reference's bottom-row poses; drop them."
+    },
+    {
+      "clip": "jump",
+      "version": 1,
+      "file": "jump_v1.png",
+      "task_id": "01a236ec-a0a4-70f6-80c8-5d4c9ca41670",
+      "references": [
+        "task:01a236e7-10bc-72be-878c-14198f9170d6 (v3 sheet)"
+      ],
+      "status": "superseded (old pigeon-like design, black eyes)",
+      "notes": "Reads as an arc: crouch, takeoff, wings up, rising, airborne frames, land."
+    },
+    {
+      "clip": "glide",
+      "version": 1,
+      "file": "glide_v1.png",
+      "task_id": "01a236ec-a56c-7643-83f6-0e4548a52183",
+      "references": [
+        "task:01a236e7-10bc-72be-878c-14198f9170d6 (v3 sheet)"
+      ],
+      "status": "rejected",
+      "notes": "Mostly flap and standing poses; only frames 3 and 7 resemble a glide."
+    },
+    {
+      "clip": "glide",
+      "version": 2,
+      "file": "glide_v2.png",
+      "task_id": "01a236ed-fa45-7416-8f58-13959885b964",
+      "references": [
+        "Art/Refs/tunki/tunki_v3_idle.png",
+        "Art/Refs/tunki/tunki_w2_flight_crop.png"
+      ],
+      "status": "pick: design source of truth",
+      "notes": "Airborne in all frames, both wings visible, very consistent. Wings are raised up rather than spread flat, and frames barely change: works as a held glide pose, not a flutter loop."
+    },
+    {
+      "clip": "crest_dash",
+      "version": 1,
+      "file": "crest_dash_v1.png",
+      "task_id": "01a236ec-aa2a-7567-a650-a49a6d6bd95f",
+      "references": [
+        "task:01a236e7-10bc-72be-878c-14198f9170d6 (v3 sheet)"
+      ],
+      "status": "superseded (old pigeon-like design, black eyes)",
+      "notes": "Wind-up (1-2), launch (3-4), horizontal dash (5-6), brake (7, odd wide eye), recover (8)."
+    },
+    {
+      "clip": "model_sheet",
+      "version": 4,
+      "file": "../model_sheet_v4.png",
+      "task_id": "01a236f0-890a-744c-9d60-ee92e1c068c5",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "approved by user",
+      "notes": "Matches glide_v2 design. Glide pose not flat; dash pose diagonal."
+    },
+    {
+      "clip": "idle",
+      "version": 2,
+      "file": "idle_v2.png",
+      "task_id": "01a236f1-69e6-7673-9ee4-3fc6e4959b2b",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "pick",
+      "notes": "Very consistent breathing loop; blink on frames 7-8."
+    },
+    {
+      "clip": "run",
+      "version": 4,
+      "file": "run_v4.png",
+      "task_id": "01a236f1-7044-72e0-b35c-076567a9f2fd",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "pick (walk)",
+      "notes": "Consistent; reads as a brisk walk, not a run (upright, no airborne frames)."
+    },
+    {
+      "clip": "jump",
+      "version": 2,
+      "file": "jump_v2.png",
+      "task_id": "01a236f1-769f-738e-ae84-8bbda477d181",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "pick",
+      "notes": "Crouch, takeoff, wing-up rise, airborne, land."
+    },
+    {
+      "clip": "crest_dash",
+      "version": 2,
+      "file": "crest_dash_v2.png",
+      "task_id": "01a236f1-7d8e-7272-a5af-698f579e2bbf",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "pick",
+      "notes": "Wind-up 1-2, launch 3, horizontal dash 4-6, brake 7, recover 8."
+    },
+    {
+      "clip": "sprint",
+      "version": 1,
+      "file": "sprint_v1.png",
+      "task_id": "01a236f8-13da-7386-9f3e-45d7b2c3e587",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "partial",
+      "notes": "Energetic flap-run with wings raised and long strides; frame 2 is a standing pose (drop it). No forward lean or airborne frames."
+    },
+    {
+      "clip": "hurt_defeat",
+      "version": 1,
+      "file": "hurt_defeat_v1.png",
+      "task_id": "01a236f8-1af8-7092-b2fc-ebb30e44c38e",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "pick",
+      "notes": "Row 1 hurt: hit/puffed, knocked back, dizzy, shake. Row 2 defeat: shocked, pop up, falling upside down with X eyes, flat on back."
+    },
+    {
+      "clip": "swing",
+      "version": 1,
+      "file": "swing_v1.png",
+      "task_id": "01a236f8-22ca-77f1-98d1-4aba341dc74c",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "partial",
+      "notes": "Tunki clings to a vertical vine (perch/climb), not hanging below the grip; no swing arc. Usable as vine-hang frames with the engine rotating the sprite around the grip point; vine drawn into the sprite."
+    },
+    {
+      "clip": "spin_tail",
+      "version": 1,
+      "file": "spin_tail_v1.png",
+      "task_id": "01a236f8-28f3-7287-99aa-b90554fb83c1",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "pick",
+      "notes": "Full 360 spin including back view (3) and front view (6), tail whipping wide."
+    },
+    {
+      "clip": "throw",
+      "version": 1,
+      "file": "throw_v1.png",
+      "task_id": "01a236f8-3000-7509-a500-e571f34a57a8",
+      "references": [
+        "Art/Refs/tunki/tunki_v4_idle.png",
+        "Art/Refs/tunki/tunki_design_glide_v2.png"
+      ],
+      "status": "pick (minor fix)",
+      "notes": "Ready, wind-up, release with open beak, settle. Frame 3 has an odd puffed face; hand-fix or reuse frame 2."
+    },
+    {
+      "clip": "glide",
+      "version": 3,
+      "file": "glide_v3.png",
+      "task_id": "01a236f8-356b-706b-b6e2-0b091cd3d4fa",
+      "references": [
+        "Art/Refs/tunki/tunki_design_glide_v2.png",
+        "Art/Refs/tunki/tunki_w2_flight_crop.png"
+      ],
+      "status": "pick",
+      "notes": "Alternates wings-up (1-2, 5-6) and flat-spread (3-4, 7-8): reads as a flutter glide loop."
+    }
+  ],
+  "design_note": "Canonical design = glide_v2 / model_sheet_v4: big crest sweeping forward over the beak, WHITE eye with small pupil (never all black), uniform bright orange, black flight feathers. v3-era strips read as a red pigeon."
+}

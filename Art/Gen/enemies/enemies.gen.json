@@ -1,0 +1,196 @@
+{
+  "created": "2026-12-02",
+  "tool": "meshy_image_to_image",
+  "layout": "2x4 model sheets, 1376x768, magenta background",
+  "style_reference": "Art/Refs/tunki/tunki_v4_idle.png",
+  "sheets": [
+    {
+      "enemy": "dart_frog",
+      "world": 1,
+      "file": "Art/Gen/enemies/dart_frog/model_sheet_v1.png",
+      "task_id": "01a236fa-c10a-76a1-b595-a1ead1057005",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/enemies/frog_bestiary.png",
+        "Art/Refs/enemies/frog_w1.png",
+        "Art/Refs/tunki/tunki_v4_idle.png"
+      ],
+      "status": "approved by user",
+      "notes": "Row 1 yellow normal (idle, crouch, hop, land; frame 4 has swirl eye). Row 2 blue glowing invulnerable (idle, throat puff, hop, stunned on back). Glow halo will need a careful key."
+    },
+    {
+      "enemy": "jaguar_cub",
+      "world": 1,
+      "file": "Art/Gen/enemies/jaguar_cub/model_sheet_v1.png",
+      "task_id": "01a236fa-c79e-74ac-98ef-3327fe652173",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/enemies/jaguar_cub_w1.png",
+        "Art/Refs/enemies/jaguar_cub_bestiary.png",
+        "Art/Refs/tunki/tunki_v4_idle.png"
+      ],
+      "status": "approved by user",
+      "notes": "Idle, 2 prowl, wiggle, pounce launch, lunge, skid, dizzy. Small effect marks (shake lines, dust, dizzy swirls) to drop or redo as VFX."
+    },
+    {
+      "enemy": "toucan",
+      "world": 1,
+      "file": "Art/Gen/enemies/toucan/model_sheet_v1.png",
+      "task_id": "01a236fa-cfbd-7022-ae93-19a56ab6250e",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/enemies/toucan_w1.png",
+        "Art/Refs/tunki/tunki_v4_idle.png"
+      ],
+      "status": "superseded",
+      "notes": "Printed text labels under each pose."
+    },
+    {
+      "enemy": "toucan",
+      "world": 1,
+      "file": "Art/Gen/enemies/toucan/model_sheet_v2.png",
+      "task_id": "01a236fb-dd00-77c5-ba4c-6e2c3c586816",
+      "ai_model": "nano-banana-2-1",
+      "credits": 4,
+      "references": [
+        "task:01a236fa-cfbd-7022-ae93-19a56ab6250e"
+      ],
+      "status": "superseded (keel-billed, not Peruvian)",
+      "notes": "Labels removed. Perch, head tilt, takeoff, wings up, flight loop, bounced-on. Keel-billed look (not a Peruvian species)."
+    },
+    {
+      "enemy": "toucan",
+      "world": 1,
+      "species": "white-throated toucan (Ramphastos tucanus cuvieri)",
+      "file": "Art/Gen/enemies/toucan/model_sheet_v3.png",
+      "task_id": "01a236fe-b6de-7310-abc2-f1e03767f51d",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Gen/enemies/toucan/model_sheet_v2.png",
+        "Art/Refs/tunki/tunki_v4_idle.png"
+      ],
+      "status": "approved by user",
+      "notes": "Same 8 poses as v2. White throat bib with yellow lower edge, red under-tail, maroon bill with yellow ridge, blue eye skin with white highlight."
+    }
+  ],
+  "strips": [
+    {
+      "enemy": "dart_frog",
+      "clip": "idle_hop",
+      "version": 1,
+      "file": "Art/Gen/enemies/dart_frog/anim/idle_hop_v1.png",
+      "task_id": "01a23706-06eb-777d-bfa6-6419794ad6b0",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/enemies/frog_yellow_idle.png"
+      ],
+      "status": "pick",
+      "notes": "Layout came out irregular (10 figures, not 2x4): idle with throat puff and blink, plus a 2-frame leap. Slice by figure, not by grid."
+    },
+    {
+      "enemy": "dart_frog",
+      "clip": "glow_stunned",
+      "version": 1,
+      "file": "Art/Gen/enemies/dart_frog/anim/glow_stunned_v1.png",
+      "task_id": "01a23706-0b96-74ab-9977-40c7d08234be",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/enemies/frog_blue_idle.png",
+        "Art/Refs/enemies/frog_yellow_idle.png"
+      ],
+      "status": "pick",
+      "notes": "Row 1 blue glow pulse dim to bright to dim (throat puff); row 2 yellow, flipped on back with dizzy eyes, then flips upright."
+    },
+    {
+      "enemy": "jaguar_cub",
+      "clip": "prowl",
+      "version": 1,
+      "file": "Art/Gen/enemies/jaguar_cub/anim/prowl_v1.png",
+      "task_id": "01a23706-1072-730b-a4b6-a7a6289d9114",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/enemies/jaguar_idle.png"
+      ],
+      "status": "rejected",
+      "notes": "12 near-identical frames; leg motion too small."
+    },
+    {
+      "enemy": "jaguar_cub",
+      "clip": "prowl",
+      "version": 2,
+      "file": "Art/Gen/enemies/jaguar_cub/anim/prowl_v2.png",
+      "task_id": "01a23707-5aa1-745e-b17d-5200eda8de19",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/enemies/jaguar_idle.png"
+      ],
+      "status": "pick",
+      "notes": "Clear 8-frame walk with paws lifting; not very low or crouched."
+    },
+    {
+      "enemy": "jaguar_cub",
+      "clip": "pounce",
+      "version": 1,
+      "file": "Art/Gen/enemies/jaguar_cub/anim/pounce_v1.png",
+      "task_id": "01a23706-154c-7377-addf-ec463db44ba5",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/enemies/jaguar_idle.png"
+      ],
+      "status": "pick",
+      "notes": "Spot, crouch, wiggle, launch, roaring lunge, airborne, landing, recover."
+    },
+    {
+      "enemy": "jaguar_cub",
+      "clip": "idle_stunned",
+      "version": 1,
+      "file": "Art/Gen/enemies/jaguar_cub/anim/idle_stunned_v1.png",
+      "task_id": "01a23706-1997-753f-867e-485590a6071f",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/enemies/jaguar_idle.png"
+      ],
+      "status": "pick",
+      "notes": "Idle, tail flick, ear twitch, yawn; squashed, pop up, dizzy wobble left and right."
+    },
+    {
+      "enemy": "toucan",
+      "clip": "fly",
+      "version": 1,
+      "file": "Art/Gen/enemies/toucan/anim/fly_v1.png",
+      "task_id": "01a23706-1e83-7243-8cf5-12d8ab3c2b11",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/enemies/toucan_fly.png"
+      ],
+      "status": "pick",
+      "notes": "Full wingbeat loop, wings up to level to down."
+    },
+    {
+      "enemy": "toucan",
+      "clip": "perch_bounced",
+      "version": 1,
+      "file": "Art/Gen/enemies/toucan/anim/perch_bounced_v1.png",
+      "task_id": "01a23706-2369-72e9-ac8f-50d299843b92",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/enemies/toucan_perch.png",
+        "Art/Refs/enemies/toucan_fly.png"
+      ],
+      "status": "pick",
+      "notes": "Perch idle: tilt, bob, blink. Bounced: flying, squashed flat, springing up, flying annoyed."
+    }
+  ]
+}

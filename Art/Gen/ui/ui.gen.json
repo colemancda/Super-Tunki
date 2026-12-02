@@ -1,0 +1,18 @@
+{
+  "set": "ui",
+  "tool": "meshy image_to_image",
+  "model": "nano-banana-pro",
+  "credits": 36,
+  "background": "#FF00FF key (except title_art, opaque)",
+  "refs": ["Art/Refs/ui/logo_concept.png", "Art/Refs/ui/title_scene_concept.png", "Art/Refs/ui/carved_stone.png"],
+  "images": [
+    {"file": "logo_v1.png", "task": "01a2373b-8420-72c5-b217-140da30017bd", "status": "pick",
+     "notes": "SUPER TUNKI / LAND OF THE SUN, spelled correctly; gold bevel over an Inti sun disc. Sliced as ui_logo."},
+    {"file": "title_art_v1.png", "task": "01a2373b-8e6d-7662-91db-1ab462a24044", "status": "pick",
+     "notes": "Jungle-to-coast panorama: waterfall, Machu Picchu, Rainbow Mountain, Nazca lines. Tunki has a white eye and no headband; slightly pigeon-ish body, acceptable for key art. Sliced as ui_title_art."},
+    {"file": "hud_icons_v1.png", "task": "01a2373b-9c27-777e-ade8-7ac848e526d4", "status": "pick",
+     "notes": "Hearts (full/half/empty), coin, Golden Tumi (+empty), portrait, Sun Disc quarter (+empty), Solar Meter frame and segment. Empty variants are near-black, so the game tints the full sprites for missing slots."},
+    {"file": "menu_kit_v1.png", "task": "01a2373b-a9ed-7200-9ffa-0d6214cf7a17", "status": "pick",
+     "notes": "Greca stone panel (9-slice), buttons (normal / highlighted / pressed), feather cursor, toggles, slider. Highlight glow picked up salmon from the magenta key: slicer defringe recolors it to gold."}
+  ]
+}

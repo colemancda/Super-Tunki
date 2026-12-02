@@ -1,0 +1,49 @@
+{
+  "boss": "amaru",
+  "world": 1,
+  "approach": "cutout: head (3 expressions) + chained round body discs + feather tail; procedural sine chain through pillars",
+  "created": "2026-12-02",
+  "tool": "meshy_image_to_image",
+  "assets": [
+    {
+      "kind": "design sheet",
+      "file": "Art/Gen/bosses/amaru/design_sheet_v1.png",
+      "task_id": "01a23724-2cf1-77d4-85ca-a38e9ef4cfba",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/bosses/amaru_relief.png",
+        "Art/Gen/world1/temple/props_v1.png",
+        "Art/Gen/tunki/model_sheet_v4.png"
+      ],
+      "status": "approved by user",
+      "notes": "Feline-serpent head, red-orange-gold feather mane, emerald/turquoise scales with gold greca, gold belly. Heads: neutral, roar, hurt."
+    },
+    {
+      "kind": "cutout parts",
+      "file": "Art/Gen/bosses/amaru/parts_v1.png",
+      "task_id": "01a23725-7607-7547-887e-8ef180934675",
+      "ai_model": "nano-banana-pro",
+      "credits": 9,
+      "references": [
+        "Art/Refs/bosses/amaru_head.png",
+        "Art/Refs/bosses/amaru_body.png"
+      ],
+      "status": "partial",
+      "notes": "Use the 3 heads and the feather tail. The jaw piece is odd. The body segments are a hollow ring and log-like chunks with cut ends, so they are replaced by segments_v1."
+    },
+    {
+      "kind": "body segments",
+      "file": "Art/Gen/bosses/amaru/segments_v1.png",
+      "task_id": "01a23726-33d6-7016-af95-a750cbe26181",
+      "ai_model": "nano-banana-2",
+      "credits": 6,
+      "references": [
+        "Art/Refs/bosses/amaru_body.png"
+      ],
+      "status": "pick",
+      "notes": "Solid discs, 1 large plus 6 small (near-identical sizes). Rotate each disc to the spine tangent and space them at about 35% of disc width so the body reads as continuous."
+    }
+  ],
+  "mockup": "Art/Gen/bosses/amaru/amaru_mockup_v1.png (scratch: 16 discs on a sine spine, weaving behind the middle pillar, Tunki for scale)"
+}

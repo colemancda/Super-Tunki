@@ -1,0 +1,29 @@
+{
+  "asset": "tunki",
+  "clip": "model_sheet",
+  "tool": "meshy_image_to_image",
+  "ai_model": "nano-banana-pro",
+  "aspect_ratio": "16:9",
+  "credits": 9,
+  "created": "2026-12-02",
+  "output_size": [
+    1376,
+    768
+  ],
+  "version": 3,
+  "status": "superseded by v4 (pigeon-like, black eyes)",
+  "task_id": "01a236e7-10bc-72be-878c-14198f9170d6",
+  "references": [
+    "Art/Gen/tunki/model_sheet_v2.png",
+    "Art/Refs/tunki/tunki_w2_flight_crop.png",
+    "Art/Refs/tunki/tunki_bestiary_poses.png"
+  ],
+  "output": "Art/Gen/tunki/model_sheet_v3.png",
+  "prompt": "Model sheet: no headband, rounded crest in every pose, black wings with orange shoulder, 2 rows x 4: idle, front, back, run / jump, glide (both wings), crest-dash, land. Flat magenta background.",
+  "pixelized": "Art/Sprites/tunki/v3_32px (Tools/SpritePipeline/pixelize.swift, 28 px tall, 16 colors)",
+  "review_notes": [
+    "Matches World 2 / bestiary design: no headband, rounded crest",
+    "8 poses as requested",
+    "At 28 px: thin legs and feet break up and need hand polish"
+  ]
+}

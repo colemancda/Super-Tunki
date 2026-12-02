@@ -60,3 +60,9 @@ fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/**/*.png
 fastlane/test_output
+.build/
+.swiftpm/
+Packages/*/.build/
+Packages/*/.swiftpm/
+Art/Build/
+.DS_Store

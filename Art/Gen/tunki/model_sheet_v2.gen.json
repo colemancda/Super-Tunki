@@ -1,0 +1,27 @@
+{
+  "asset": "tunki",
+  "clip": "model_sheet",
+  "tool": "meshy_image_to_image",
+  "ai_model": "nano-banana-pro",
+  "aspect_ratio": "16:9",
+  "credits": 9,
+  "created": "2026-12-02",
+  "output_size": [
+    1376,
+    768
+  ],
+  "version": 2,
+  "status": "superseded",
+  "task_id": "01a236e5-cd3a-755a-ba0b-d9d650ae61e2",
+  "references": [
+    "task:01a236e4-0761-710e-a902-22cb63626e6c (v1)"
+  ],
+  "output": "Art/Gen/tunki/model_sheet_v2.png",
+  "prompt": "Redraw v1 with the headband removed; six poses in one row; glide with both wings spread; horizontal crest-dash.",
+  "review_notes": [
+    "Headband removed",
+    "Still 7 poses in two rows",
+    "Second run pose lost the crest",
+    "Glide still one orange wing"
+  ]
+}
